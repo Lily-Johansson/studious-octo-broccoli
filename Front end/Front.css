@@ -35,7 +35,7 @@ p, h1, h2{
 }
 
 .hero-image button {
-  
+
   position:absolute;
   bottom: 15px;
   right: 30px;
@@ -46,6 +46,7 @@ p, h1, h2{
   background-color: #bc711b;;
   text-align: center;
   cursor: pointer;
+  border-radius: 10px;
 }
 
 
